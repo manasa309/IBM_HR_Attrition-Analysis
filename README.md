@@ -1,7 +1,7 @@
 SOURCE OF DATASET: "Kaggle:IBM HR Analytics Employee Attrition & Performance"
 https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset
 
-
+Dashboard Link: https://app.powerbi.com/view?r=eyJrIjoiYmM2MWUwMjYtNGZiYi00MzRjLWJmMmYtODJkZDY3ZjljNDAxIiwidCI6IjBmNDMxZDgzLTE5MzctNDhiZC04NmIwLTVmZTY4MjJjZGU2OSJ9
 
 
 Attrition (also called employee turnover or churn) is the rate at which employees leave a company over time—whether by resigning, retiring, or being let go—and are not immediately replaced.
